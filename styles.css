@@ -74,6 +74,56 @@
   cursor: pointer;
 }
 
+.balance-card {
+  background: linear-gradient(135deg, #102b25, #071713);
+  border: 1px solid rgba(80, 220, 160, 0.25);
+  border-radius: 22px;
+  padding: 26px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+.balance-card .eyebrow {
+  color: #a4c8b8;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+#total-saved {
+  color: #ffffff;
+  font-size: clamp(28px, 6vw, 42px);
+  font-weight: 800;
+  margin: 15px 0 24px;
+  overflow-wrap: anywhere;
+}
+
+.money-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.money-actions button {
+  flex: 1;
+  min-width: 90px;
+  padding: 13px;
+  border: 0;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.deposit-btn {
+  background: #20c982;
+  color: #062015;
+}
+
+.withdraw-btn,
+.transfer-btn {
+  background: #24443a;
+  color: #ffffff;
+}
+
+
 .transfer-btn {
   background: #456b63;
 }
