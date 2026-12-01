@@ -226,6 +226,40 @@
   }
 }
 
+.auth-panel {
+  padding: clamp(24px, 5vw, 42px);
+  border-radius: 24px;
+  background: linear-gradient(145deg, #102b25, #081b15);
+  border: 1px solid rgba(80, 220, 160, 0.2);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+}
+
+.auth-panel h1 {
+  font-size: clamp(34px, 7vw, 54px);
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+  color: #ffffff;
+  margin: 18px 0;
+}
+
+.auth-panel h1 em {
+  color: #20c982;
+  font-style: normal;
+}
+
+.auth-panel .muted {
+  color: #a8c4b7;
+  line-height: 1.7;
+  max-width: 440px;
+}
+
+.auth-panel .eyebrow {
+  color: #20c982;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
 
 
 
