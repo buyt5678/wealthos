@@ -123,6 +123,28 @@
   color: #ffffff;
 }
 
+@media (max-width: 600px) {
+  .balance-card {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .money-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .money-actions button {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .money-actions .deposit-btn {
+    grid-column: span 2;
+  }
+}
+
+
 
 .transfer-btn {
   background: #456b63;
