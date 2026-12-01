@@ -144,6 +144,42 @@
   }
 }
 
+.deposit-form {
+  margin-top: 20px;
+  padding: 22px;
+  background: #102b25;
+  border: 1px solid rgba(80, 220, 160, 0.25);
+  border-radius: 18px;
+  color: white;
+}
+
+.deposit-form h3 {
+  margin-top: 0;
+  color: #20c982;
+}
+
+.deposit-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  margin: 10px 0 16px;
+  border: 1px solid #42675a;
+  border-radius: 10px;
+  background: #071713;
+  color: white;
+}
+
+.deposit-form button {
+  padding: 12px 18px;
+  margin: 5px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+
+
 
 
 .transfer-btn {
